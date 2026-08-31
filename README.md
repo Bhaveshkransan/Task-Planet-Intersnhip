@@ -9,9 +9,9 @@ A full-stack social media post application inspired by the **TaskPlanet Social F
 ## 🌟 Live Demo & Links
 
 - **GitHub Repository**: [https://github.com/Bhaveshkransan/Task-Planet-Intersnhip](https://github.com/Bhaveshkransan/Task-Planet-Intersnhip)
+- **Backend API (Render)**: [https://task-planet-intersnhip.onrender.com](https://task-planet-intersnhip.onrender.com)
+- **Database**: MongoDB Atlas Cloud Database (`cluster0.sp85puh.mongodb.net`)
 - **Frontend App**: Deploying on Vercel
-- **Backend API**: Deploying on Render
-- **Database**: MongoDB Atlas Cluster
 
 ---
 
