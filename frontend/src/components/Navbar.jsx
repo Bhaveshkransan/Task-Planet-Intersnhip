@@ -13,13 +13,11 @@ import {
   ListItemIcon,
   Divider,
   Tooltip,
-  Chip,
 } from '@mui/material';
 import {
   Public as PlanetIcon,
   AddCircleOutline as AddPostIcon,
   Logout as LogoutIcon,
-  Person as PersonIcon,
   Login as LoginIcon,
   PersonAdd as SignupIcon,
 } from '@mui/icons-material';
@@ -72,7 +70,6 @@ const Navbar = ({ onOpenCreateModal }) => {
           <Box
             component={Link}
             to="/"
-            disableRipple
             sx={{
               display: 'flex',
               alignItems: 'center',
