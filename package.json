@@ -1,0 +1,22 @@
+{
+  "name": "taskplanet-social-app",
+  "version": "1.0.0",
+  "description": "TaskPlanet Mini Social Post Application (3W Full Stack Internship Assignment)",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test:backend": "cd backend && npm test",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start"
+  },
+  "keywords": [
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "taskplanet",
+    "mui"
+  ],
+  "author": "",
+  "license": "ISC"
+}
