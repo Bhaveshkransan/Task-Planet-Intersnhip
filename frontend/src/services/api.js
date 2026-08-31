@@ -1,8 +1,20 @@
 import axios from 'axios';
 
-// Create Axios client with base URL
+// Base API URL configuration (uses environment variable if provided, or live Render backend fallback)
+const getBaseURL = () => {
+  if (import.meta.env.VITE_API_URL) {
+    return import.meta.env.VITE_API_URL;
+  }
+  // If running locally in development mode with proxy
+  if (import.meta.env.DEV) {
+    return '/api';
+  }
+  // Production fallback to live Render backend API
+  return 'https://task-planet-intersnhip.onrender.com/api';
+};
+
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || '/api',
+  baseURL: getBaseURL(),
   headers: {
     'Content-Type': 'application/json',
   },
